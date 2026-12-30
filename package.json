@@ -1,0 +1,31 @@
+{
+  "name": "@voiden/plugin-wsdl-import",
+  "version": "0.1.0",
+  "type": "module",
+  "private": false,
+  "description": "Import WSDL files as ready-to-send SOAP requests",
+  "main": "./src/plugin.ts",
+  "scripts": {
+    "build": "node build.mjs",
+    "package": "node build.mjs && zip -j dist/wsdl-import.zip dist/wsdl-import.js dist/manifest.json dist/changelog.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "release": "node build.mjs && node generate-manifest.mjs"
+  },
+  "peerDependencies": {
+    "@voiden/sdk": ">=1.0.10",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@voiden/sdk": "^1.0.10",
+    "jsdom": "^29.1.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0",
+    "vitest": "^1.0.0"
+  }
+}

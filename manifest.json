@@ -1,0 +1,32 @@
+{
+  "id": "wsdl-import",
+  "name": "WSDL Importer",
+  "description": "Import a WSDL from a file or URL and get a ready-to-send SOAP request for every operation",
+  "version": "0.1.0",
+  "voidenVersion": ">=2.5.0",
+  "author": "Voiden Team",
+  "enabled": true,
+  "priority": 50,
+  "readme": "Turn a WSDL 1.1 file or URL into SOAP 1.1 and 1.2 requests, with the endpoint, SOAPAction, content type and a sample XML body filled in.",
+  "permissions": ["commandPalette", "contextMenus"],
+  "capabilities": {
+    "commandPalette": {},
+    "contextMenus": {},
+    "fileSystem": {
+      "operations": ["create-directory", "write-file"],
+      "description": "Creates a folder with one .void file per SOAP operation"
+    },
+    "integration": {
+      "dependencies": [
+        { "extension": "voiden-rest-api", "reason": "Uses its helpers to write request blocks", "required": true }
+      ]
+    }
+  },
+  "dependencies": { "core": "^1.0.0", "sdk": "^1.0.0", "voiden-rest-api": "^1.0.0" },
+  "features": [
+    "Import WSDL 1.1 from a file or URL, including imported WSDL and XSD files",
+    "SOAP 1.1 and SOAP 1.2, document and RPC style",
+    "Sample XML bodies with correct namespaces, enumerations, defaults and required attributes",
+    "Choose which operations to import"
+  ]
+}

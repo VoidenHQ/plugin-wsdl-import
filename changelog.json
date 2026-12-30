@@ -1,0 +1,12 @@
+[
+  {
+    "version": "v0.1.0",
+    "date": "30/12/2026",
+    "title": "First Release",
+    "changes": {
+      "Added": [
+        "Import a WSDL 1.1 file or URL and create a SOAP request for each operation"
+      ]
+    }
+  }
+]
